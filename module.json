@@ -1,0 +1,94 @@
+{
+  "module_id": "freebird.transformations.f-04-01",
+  "module_type": "cube_links",
+  "dependency_types": {
+    "references": [
+      "freebird.input-layer.eil",
+      "freebird.manual-derivations.shared",
+      "freebird.reference-definitions.shared",
+      "freebird.reference-output-layer.f-04-01"
+    ],
+    "derived_from": [
+      "freebird.configuration.finrep",
+      "freebird.input-layer.eil",
+      "freebird.manual-derivations.shared",
+      "freebird.reference-output-layer.f-04-01",
+      "freebird.semantic-integrations.f-04-01"
+    ]
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Executable SM Cubes transformations and routines for f-04-01.",
+    "v1.1.0 (2026-12-23): the content of freebird.transformations.f-04-01-ecb v1.0.0 (commit c35a673c8214f49a04fec26793ac65dbea652556), which the BIRD release REL_RD20260301_CT202610291646 generated and freebird.workspace.finrep-all pins, published under this module's own name. Every artefact is byte-identical to that commit; dependencies on renamed modules name them without the -ecb suffix. It replaces this module's earlier content (v1.0.0, commit 1f289fc7f2605222cee7dd6becf1d2671a40299a, from the eil67 line), which only freebird.report-release.corep_finrep, now archived, pinned. freebird.transformations.f-04-01-ecb is archived."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_link",
+      "row_selector": "rows selected by report transformation",
+      "rows_expected": 82,
+      "rows_written": 82,
+      "sha256": "985892b44aec0697a04d7a55550cca42fbec526893220c388aea929beee50ec8"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_structure_item_link",
+      "row_selector": "rows selected by owning cube link",
+      "rows_expected": 96,
+      "rows_written": 96,
+      "sha256": "53f684d788de4ba305f5e05f1c7f98424a66dd78daa6d951fc0f6cd15d0d3654"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "output_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "logical_transformation_rule",
+      "row_selector": "rows selected by executable metadata ownership",
+      "rows_expected": 69,
+      "rows_written": 69,
+      "sha256": "a6b473de688710cd0b38dfdb459ee86bc5d263bc259820141607ac1f9edd3d0d"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/routine.csv",
+      "output_file": "artefacts/smcubes_artefacts/routine.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "routine",
+      "row_selector": "rows selected by executable metadata ownership",
+      "rows_expected": 82,
+      "rows_written": 82,
+      "sha256": "4478740165c43275e72240b97d6a9f1d30f16ef4ef661edd2e63371be1c079d3"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.configuration.finrep": "v1.3.0",
+    "freebird.input-layer.eil": "v1.3.0",
+    "freebird.manual-derivations.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0",
+    "freebird.reference-output-layer.f-04-01": "v1.3.0",
+    "freebird.semantic-integrations.f-04-01": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.f-04-01",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.transformations.f-04-01"
+  },
+  "artefact_paths": "module",
+  "content_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.f-04-01-ecb",
+    "branch": "v1.0.0",
+    "commit": "c35a673c8214f49a04fec26793ac65dbea652556",
+    "path": "."
+  }
+}
